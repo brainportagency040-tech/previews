@@ -1,0 +1,1810 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kledingreparatie &amp; Stomerij Burhan — Geldropseweg 53, Eindhoven</title>
+  <meta name="description" content="Ruim 30 jaar vakmanschap in kledingreparatie, maatwerk en stomerij aan de Geldropseweg 53 in Eindhoven. 4,7 ★ op Google. Bel direct 040 209 55 10.">
+  <meta property="og:title" content="Kledingreparatie &amp; Stomerij Burhan — Eindhoven">
+  <meta property="og:description" content="Al meer dan 30 jaar hét vertrouwde adres aan de Geldropseweg 53 in Eindhoven voor kledingreparatie, maatwerk, stomerij, gordijnen en kussens.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --linen: #F7F4EE;
+      --linen-deep: #EFEAE0;
+      --paper: #FCFBF8;
+      --navy: #141D2B;
+      --navy-soft: #1E2B3E;
+      --slate: #434E5E;
+      --muted: #6C7582;
+      --brass: #B07E42;
+      --brass-light: #D4A96A;
+      --brass-soft: rgba(176, 126, 66, 0.12);
+      --terracotta: #9E4B33;
+      --border: #E3DBD0;
+      --border-strong: #CFC4B4;
+      --green: #1F6E4A;
+      --green-bg: #E7F4ED;
+      --red-soft: #9B3636;
+      --red-bg: #FAECEC;
+      --shadow-sm: 0 2px 10px rgba(20, 29, 43, 0.05);
+      --shadow-md: 0 14px 36px rgba(20, 29, 43, 0.09);
+      --shadow-lg: 0 28px 64px rgba(20, 29, 43, 0.14);
+      --radius: 14px;
+      --radius-lg: 22px;
+      --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--linen);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(176, 126, 66, 0.07) 0%, transparent 42%),
+        radial-gradient(circle at 88% 22%, rgba(20, 29, 43, 0.04) 0%, transparent 38%);
+      color: var(--navy);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Scroll progress hairline */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--brass), var(--terracotta));
+      z-index: 120;
+      transition: width 0.08s linear;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(247, 244, 238, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 78px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--navy);
+    }
+
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--navy);
+    }
+
+    .brand-sub {
+      font-size: 10.5px;
+      white-space: nowrap;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--slate);
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover { color: var(--navy); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-family: var(--sans);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active { transform: translateY(1px) scale(0.99); }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #FFFFFF;
+      box-shadow: 0 8px 22px rgba(20, 29, 43, 0.18);
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-soft);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(20, 29, 43, 0.24);
+    }
+
+    .btn-brass {
+      background: var(--brass);
+      color: #FFFFFF;
+      box-shadow: 0 8px 22px rgba(176, 126, 66, 0.26);
+    }
+
+    .btn-brass:hover {
+      background: #9B6D36;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: var(--paper);
+      color: var(--navy);
+      border-color: var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--navy);
+      background: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 58px 0 84px;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: 54px;
+      align-items: center;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--navy);
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 4px rgba(31, 110, 74, 0.16);
+      flex-shrink: 0;
+    }
+
+    .status-pill.is-closed .status-dot {
+      background: var(--terracotta);
+      box-shadow: 0 0 0 4px rgba(158, 75, 51, 0.16);
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin: 0 0 12px;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(42px, 5.2vw, 66px);
+      font-weight: 600;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      margin: 0 0 22px;
+      color: var(--navy);
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--brass);
+      font-weight: 500;
+    }
+
+    .hero-lead {
+      font-size: 17px;
+      line-height: 1.68;
+      color: var(--slate);
+      margin: 0 0 30px;
+      max-width: 540px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+
+    .hero-cta-row .btn {
+      padding: 14px 24px;
+      font-size: 15px;
+    }
+
+    .hero-facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .hero-fact strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+
+    .hero-fact span {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* 3D Perspective Atelier Stage */
+    .atelier-stage-wrap {
+      perspective: 1200px;
+      position: relative;
+    }
+
+    .atelier-stage {
+      position: relative;
+      background: var(--navy);
+      color: #F7F4EE;
+      border-radius: var(--radius-lg);
+      padding: 34px;
+      box-shadow: var(--shadow-lg);
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      overflow: hidden;
+      border: 1px solid rgba(212, 169, 106, 0.28);
+    }
+
+    .atelier-stage::before {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border: 1px dashed rgba(212, 169, 106, 0.34);
+      border-radius: 14px;
+      pointer-events: none;
+    }
+
+    .stage-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 22px;
+      position: relative;
+      z-index: 2;
+      transform: translateZ(24px);
+    }
+
+    .stage-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--brass-light);
+    }
+
+    .stage-rating {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(212, 169, 106, 0.3);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    .stage-art {
+      position: relative;
+      z-index: 2;
+      background: linear-gradient(155deg, rgba(255,255,255,0.06), rgba(176,126,66,0.08));
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 22px;
+      transform: translateZ(34px);
+    }
+
+    .stage-art svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .stage-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      position: relative;
+      z-index: 2;
+      transform: translateZ(42px);
+    }
+
+    .stage-mini {
+      background: rgba(252, 251, 248, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .stage-mini small {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--brass-light);
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+
+    .stage-mini strong {
+      display: block;
+      font-size: 14px;
+      color: #FFFFFF;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    /* Section common */
+    section {
+      padding: 82px 0;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 44px;
+      flex-wrap: wrap;
+    }
+
+    h2 {
+      font-family: var(--serif);
+      font-size: clamp(34px, 3.8vw, 48px);
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: -0.015em;
+      margin: 0;
+      color: var(--navy);
+    }
+
+    .section-desc {
+      max-width: 460px;
+      color: var(--slate);
+      margin: 0;
+      font-size: 15.5px;
+    }
+
+    /* 3D Reveal Animation */
+    .js-anim .reveal-3d {
+      opacity: 0;
+      transform: perspective(1000px) translate3d(0, 34px, -30px) rotateX(6deg);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform, opacity;
+    }
+
+    .js-anim .reveal-3d.is-visible {
+      opacity: 1;
+      transform: perspective(1000px) translate3d(0, 0, 0) rotateX(0deg);
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      perspective: 1200px;
+    }
+
+    .service-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+      transform-style: preserve-3d;
+    }
+
+    .service-card:hover {
+      border-color: var(--brass);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-num {
+      font-family: var(--serif);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--brass);
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .service-card h3 {
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 600;
+      margin: 0 0 12px;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+
+    .service-card p {
+      color: var(--slate);
+      margin: 0 0 20px;
+      font-size: 15px;
+    }
+
+    .service-list {
+      list-style: none;
+      padding: 18px 0 0;
+      margin: 0 0 22px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 14px;
+    }
+
+    .service-list li {
+      font-size: 13.5px;
+      color: var(--navy);
+      position: relative;
+      padding-left: 16px;
+    }
+
+    .service-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 1.5px;
+      background: var(--brass);
+    }
+
+    .service-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+      text-decoration: none;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      font-family: var(--sans);
+    }
+
+    .service-action:hover { color: var(--brass); }
+
+    /* Heritage / Craftsmanship Dark Band */
+    .atelier-band {
+      background: var(--navy);
+      color: #F7F4EE;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .atelier-band::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(
+        -45deg,
+        rgba(212, 169, 106, 0.035) 0,
+        rgba(212, 169, 106, 0.035) 1px,
+        transparent 1px,
+        transparent 22px
+      );
+      pointer-events: none;
+    }
+
+    .atelier-band h2 { color: #FFFFFF; }
+    .atelier-band .eyebrow { color: var(--brass-light); }
+
+    .heritage-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 52px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .heritage-quote {
+      font-family: var(--serif);
+      font-size: clamp(24px, 2.5vw, 31px);
+      line-height: 1.35;
+      color: #F7F4EE;
+      margin: 22px 0 26px;
+      font-weight: 500;
+    }
+
+    .heritage-body {
+      color: rgba(247, 244, 238, 0.78);
+      font-size: 15.5px;
+      margin: 0 0 28px;
+    }
+
+    .promises-stack {
+      display: grid;
+      gap: 16px;
+    }
+
+    .promise-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(212, 169, 106, 0.24);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+    }
+
+    .promise-card strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 23px;
+      font-weight: 600;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .promise-card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: rgba(247, 244, 238, 0.76);
+    }
+
+    /* Reviews Section */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .review-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .stars {
+      color: var(--brass);
+      font-size: 15px;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+
+    .review-card p {
+      margin: 0 0 18px;
+      color: var(--navy);
+      font-size: 15px;
+      line-height: 1.62;
+    }
+
+    .review-meta {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Interactive Request Form */
+    .request-section {
+      background: var(--linen-deep);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .request-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: 44px;
+      align-items: start;
+    }
+
+    .request-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 34px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .field-label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-bottom: 22px;
+    }
+
+    .choice-pill {
+      padding: 10px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      color: var(--navy);
+      font-family: var(--sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .choice-pill:hover {
+      border-color: var(--navy);
+    }
+
+    .choice-pill.is-active {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+      box-shadow: 0 6px 16px rgba(20, 29, 43, 0.18);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .input-wrap {
+      margin-bottom: 16px;
+    }
+
+    .form-grid .input-wrap { margin-bottom: 0; }
+
+    input[type="text"],
+    input[type="tel"],
+    textarea {
+      width: 100%;
+      padding: 13px 15px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      font-family: var(--sans);
+      font-size: 15px;
+      color: var(--navy);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--brass);
+      box-shadow: 0 0 0 3px var(--brass-soft);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 98px;
+    }
+
+    .form-error {
+      display: none;
+      background: var(--red-bg);
+      color: var(--red-soft);
+      border: 1px solid rgba(155, 54, 54, 0.25);
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .form-error.is-visible { display: block; }
+
+    .form-confirmation {
+      display: none;
+      background: var(--green-bg);
+      border: 1px solid rgba(31, 110, 74, 0.28);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .form-confirmation.is-visible { display: block; }
+
+    .form-confirmation h3 {
+      font-family: var(--serif);
+      font-size: 28px;
+      margin: 0 0 8px;
+      color: var(--green);
+    }
+
+    .summary-box {
+      background: #FFFFFF;
+      border: 1px solid rgba(31, 110, 74, 0.2);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 14px;
+      color: var(--navy);
+      white-space: pre-line;
+      margin: 14px 0 18px;
+    }
+
+    .confirm-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .side-contact-box {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-top: 24px;
+    }
+
+    .side-contact-box h4 {
+      font-family: var(--serif);
+      font-size: 24px;
+      margin: 0 0 10px;
+    }
+
+    .side-contact-box p {
+      margin: 0 0 16px;
+      font-size: 14.5px;
+      color: var(--slate);
+    }
+
+    /* Hours & Location */
+    .location-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .hours-card, .map-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .live-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      border-radius: 12px;
+      background: var(--green-bg);
+      color: var(--green);
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+
+    .live-banner.is-closed {
+      background: var(--red-bg);
+      color: var(--red-soft);
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .hours-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hours-table tr:last-child { border-bottom: none; }
+
+    .hours-table td {
+      padding: 11px 8px;
+      font-size: 15px;
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hours-table tr.is-today {
+      background: var(--brass-soft);
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .hours-table tr.is-today td:first-child::after {
+      content: " · Vandaag";
+      color: var(--brass);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .map-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .map-embed {
+      width: 100%;
+      height: 260px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      background: #E8E3D9;
+      position: relative;
+    }
+
+    .map-embed iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .address-block {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .address-block strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 25px;
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+
+    .address-block p {
+      margin: 0;
+      color: var(--slate);
+      font-size: 14.5px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0 64px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Sticky Mobile Bar */
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(20, 29, 43, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(212, 169, 106, 0.3);
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .mobile-bar a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 9px 6px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .mobile-bar a.mobile-primary {
+      background: var(--brass);
+      color: #FFFFFF;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .nav-links { display: none; }
+      .hero-grid,
+      .heritage-grid,
+      .request-layout,
+      .location-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .services-grid { grid-template-columns: 1fr; }
+      .reviews-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 680px) {
+      body { padding-bottom: 78px; }
+      .container { padding: 0 18px; }
+      .header-inner { height: 66px; gap: 10px; }
+      .brand { gap: 9px; min-width: 0; }
+      .brand-mark { width: 38px; height: 38px; }
+      .brand-name { font-size: 19px; }
+      .brand-sub { white-space: normal; font-size: 9px; letter-spacing: 0.07em; line-height: 1.2; }
+      .header-actions .btn-outline { display: none; }
+      .header-actions .btn { padding: 9px 12px; font-size: 12.5px; gap: 6px; }
+      .hero { padding: 34px 0 54px; }
+      section { padding: 56px 0; }
+      .hero-facts { grid-template-columns: 1fr 1fr; gap: 14px; }
+      .hero-fact:last-child { grid-column: 1 / -1; }
+      .atelier-stage { padding: 22px; }
+      .stage-cards { grid-template-columns: 1fr; }
+      .service-card { padding: 24px; }
+      .service-list { grid-template-columns: 1fr; }
+      .request-card, .hours-card, .map-card { padding: 22px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .mobile-bar { display: grid; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal-3d {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .atelier-stage, .service-card, .btn {
+        transition: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Kledingreparatie & Stomerij Burhan">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="16" fill="#141D2B"/>
+          <rect x="7" y="7" width="50" height="50" rx="12" stroke="#D4A96A" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <text x="32" y="40" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="31" font-weight="700" fill="#F7F4EE">B</text>
+          <path d="M17 48C25 45 39 45 47 48" stroke="#D4A96A" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="48.5" cy="17.5" r="2.2" fill="#D4A96A"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Burhan</span>
+          <span class="brand-sub">Kledingreparatie &amp; Stomerij</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Hoofdnavigatie">
+        <a href="#diensten">Diensten</a>
+        <a href="#vakmanschap">Vakmanschap</a>
+        <a href="#beoordelingen">Beoordelingen</a>
+        <a href="#aanvraag">Aanvraag</a>
+        <a href="#openingstijden">Openingstijden</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#openingstijden" class="btn btn-outline">Geldropseweg 53</a>
+        <a href="tel:+31402095510" class="btn btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          040 209 55 10
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Editorial Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill" id="heroStatusPill" role="status" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="heroStatusText">Openingstijden laden…</span>
+          </div>
+
+          <p class="eyebrow">Eindhoven · Stratum · Geldropseweg 53</p>
+          <h1>Ruim 30 jaar <em>vakmanschap</em> in kledingreparatie &amp; stomerij.</h1>
+          <p class="hero-lead">
+            Wat begon als een thuisatelier is uitgegroeid tot hét vertrouwde adres in Eindhoven. Van een kapotte rits of pasvorm op maat tot professioneel stomen van kleding, gordijnen en kussens — altijd zorgvuldig hersteld, zonder verrassingen.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#aanvraag" class="btn btn-primary">Reparatie of stomerij aanvragen</a>
+            <a href="tel:+31402095510" class="btn btn-outline">Bel direct · 040 209 55 10</a>
+          </div>
+
+          <div class="hero-facts">
+            <div class="hero-fact">
+              <strong>30+ jaar</strong>
+              <span>Ervaring in Eindhoven</span>
+            </div>
+            <div class="hero-fact">
+              <strong>4,7 ★</strong>
+              <span>Uit 52 Google-reviews</span>
+            </div>
+            <div class="hero-fact">
+              <strong>Vr tot 20:30</strong>
+              <span>Koopavond geopend</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Tilt Atelier Showcase -->
+        <div class="atelier-stage-wrap">
+          <div class="atelier-stage" id="heroStage">
+            <div class="stage-top">
+              <span class="stage-tag">Atelier Geldropseweg 53</span>
+              <span class="stage-rating">★ 4,7 · 52 reviews</span>
+            </div>
+
+            <div class="stage-art">
+              <svg viewBox="0 0 460 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kleermakersatelier illustratie met meetlint, stiksels en kleermakersschaar">
+                <!-- Woven linen grid backdrop -->
+                <rect x="0.5" y="0.5" width="459" height="229" rx="10" fill="#182334" stroke="rgba(212,169,106,0.28)"/>
+                <!-- Pattern lines -->
+                <path d="M26 42 H434" stroke="rgba(247,244,238,0.12)" stroke-dasharray="5 5"/>
+                <path d="M26 188 H434" stroke="rgba(247,244,238,0.12)" stroke-dasharray="5 5"/>
+                <!-- Tailoring ruler / tape measure along top -->
+                <rect x="34" y="24" width="392" height="22" rx="4" fill="#D4A96A" fill-opacity="0.16" stroke="#D4A96A" stroke-opacity="0.55"/>
+                <g stroke="#D4A96A" stroke-width="1.2">
+                  <line x1="56" y1="24" x2="56" y2="35"/><line x1="76" y1="24" x2="76" y2="31"/>
+                  <line x1="96" y1="24" x2="96" y2="35"/><line x1="116" y1="24" x2="116" y2="31"/>
+                  <line x1="136" y1="24" x2="136" y2="35"/><line x1="156" y1="24" x2="156" y2="31"/>
+                  <line x1="176" y1="24" x2="176" y2="35"/><line x1="196" y1="24" x2="196" y2="31"/>
+                  <line x1="216" y1="24" x2="216" y2="35"/><line x1="236" y1="24" x2="236" y2="31"/>
+                  <line x1="256" y1="24" x2="256" y2="35"/><line x1="276" y1="24" x2="276" y2="31"/>
+                  <line x1="296" y1="24" x2="296" y2="35"/><line x1="316" y1="24" x2="316" y2="31"/>
+                  <line x1="336" y1="24" x2="336" y2="35"/><line x1="356" y1="24" x2="356" y2="31"/>
+                  <line x1="376" y1="24" x2="376" y2="35"/><line x1="396" y1="24" x2="396" y2="31"/>
+                </g>
+                <!-- Tailored lapel silhouette -->
+                <path d="M138 66 L205 112 L192 172 L112 172 L118 82 Z" fill="#F7F4EE" fill-opacity="0.06" stroke="#D4A96A" stroke-width="1.4"/>
+                <path d="M322 66 L255 112 L268 172 L348 172 L342 82 Z" fill="#F7F4EE" fill-opacity="0.06" stroke="#D4A96A" stroke-width="1.4"/>
+                <!-- Fine brass needle & curved thread -->
+                <path d="M74 152 C140 120, 195 162, 230 116 C265 70, 328 118, 386 88" stroke="#D4A96A" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round"/>
+                <line x1="205" y1="142" x2="262" y2="85" stroke="#F7F4EE" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="265" cy="82" r="3.5" stroke="#D4A96A" stroke-width="1.8"/>
+                <!-- Monogram seal center bottom -->
+                <text x="230" y="210" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="17" font-style="italic" fill="#D4A96A" letter-spacing="1.6">Kwaliteit · Snelle service · Advies op maat</text>
+              </svg>
+            </div>
+
+            <div class="stage-cards">
+              <div class="stage-mini">
+                <small>Geen nieuwe kleding nodig</small>
+                <strong>Geef uw favoriete kledingstuk een tweede leven</strong>
+              </div>
+              <div class="stage-mini">
+                <small>Loop direct binnen</small>
+                <strong>Geldropseweg 53, 5611 SC Eindhoven</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="diensten">
+      <div class="container">
+        <div class="section-head reveal-3d">
+          <div>
+            <p class="eyebrow">Onze diensten</p>
+            <h2>Zorgvuldig herstel &amp; stomerij<br>onder één dak.</h2>
+          </div>
+          <p class="section-desc">
+            U kunt bij ons terecht met al uw dagelijkse kleding, nette pakken, gordijnen, kussens en tassen. We denken met u mee en geven vooraf eerlijk advies.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal-3d tilt-card">
+            <div>
+              <div class="service-num">
+                <span>01 / HERSTEL</span>
+                <span>Kledingreparatie</span>
+              </div>
+              <h3>Kledingreparatie</h3>
+              <p>Een kapotte rits, losse zoom of scheur betekent niet dat een kledingstuk weg hoeft. Wij herstellen schade onzichtbaar en stevig.</p>
+              <ul class="service-list">
+                <li>Ritsen vervangen (jas, broek, rok)</li>
+                <li>Scheuren &amp; naden herstellen</li>
+                <li>Voeringen vernieuwen</li>
+                <li>Knopen, drukkers &amp; zomen</li>
+              </ul>
+            </div>
+            <button type="button" class="service-action" data-select-service="Kledingreparatie">
+              Vraag reparatie aan →
+            </button>
+          </article>
+
+          <article class="service-card reveal-3d tilt-card">
+            <div>
+              <div class="service-num">
+                <span>02 / PASVORM</span>
+                <span>Maatwerk</span>
+              </div>
+              <h3>Kleding op maat</h3>
+              <p>Zit uw colbert, jurk of broek net niet lekker? Wij spelden in de winkel nauwkeurig af zodat elk kledingstuk weer als gegoten zit.</p>
+              <ul class="service-list">
+                <li>Broeken &amp; mouwen inkorten</li>
+                <li>Colberts &amp; jurken versmallen</li>
+                <li>Taille innemen of uitleggen</li>
+                <li>Persoonlijk pasadvies in de zaak</li>
+              </ul>
+            </div>
+            <button type="button" class="service-action" data-select-service="Kleding op maat">
+              Vraag maatwerk aan →
+            </button>
+          </article>
+
+          <article class="service-card reveal-3d tilt-card">
+            <div>
+              <div class="service-num">
+                <span>03 / REINIGING</span>
+                <span>Textielverzorging</span>
+              </div>
+              <h3>Stomerij</h3>
+              <p>Met onze stomerijservice verwijderen wij hardnekkige vlekken, bacteriën en geurtjes — veilig voor kwetsbare stoffen en kostuums.</p>
+              <ul class="service-list">
+                <li>Kostuums, colberts &amp; jassen</li>
+                <li>Jurken &amp; delicate stoffen</li>
+                <li>Vlekken &amp; geurtjes verwijderen</li>
+                <li>Strak geperst terug</li>
+              </ul>
+            </div>
+            <button type="button" class="service-action" data-select-service="Stomerij">
+              Vraag stomerij aan →
+            </button>
+          </article>
+
+          <article class="service-card reveal-3d tilt-card">
+            <div>
+              <div class="service-num">
+                <span>04 / INTERIEUR &amp; MEER</span>
+                <span>Overig textiel</span>
+              </div>
+              <h3>Gordijnen, kussens &amp; tassen</h3>
+              <p>Ook voor woontextiel en accessoires staan we klaar: van gordijnen op maat maken tot het reinigen en repareren van kussens en tassen.</p>
+              <ul class="service-list">
+                <li>Gordijnen inkorten &amp; herstellen</li>
+                <li>Kussens reinigen &amp; repareren</li>
+                <li>Tassen &amp; ritsen repareren</li>
+                <li>Overig huishoudtextiel</li>
+              </ul>
+            </div>
+            <button type="button" class="service-action" data-select-service="Gordijnen, kussens & tassen">
+              Vraag textielservice aan →
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heritage & Craftsmanship -->
+    <section class="atelier-band" id="vakmanschap">
+      <div class="container heritage-grid">
+        <div class="reveal-3d">
+          <p class="eyebrow">Bekend gezicht in Eindhoven</p>
+          <h2>Van thuisatelier naar hét adres op de Geldropseweg.</h2>
+          <p class="heritage-quote">
+            “Kledingreparatie &amp; Stomerij Burhan staat voor kwaliteit. Dat is onze belofte: geen verrassingen, eerlijk advies en altijd een snelle service.”
+          </p>
+          <p class="heritage-body">
+            Al meer dan dertig jaar helpen wij Eindhovenaren om langer plezier te hebben van hun kleding en textiel. Heeft u een speciaal verzoek of twijfelt u of een reparatie mogelijk is? Loop gerust binnen aan de Geldropseweg 53 of bel ons direct.
+          </p>
+          <a href="tel:+31402095510" class="btn btn-brass">Bel het atelier · 040 209 55 10</a>
+        </div>
+
+        <div class="promises-stack reveal-3d">
+          <div class="promise-card">
+            <strong>Nette stiksels &amp; strakke afwerking</strong>
+            <p>We werken met passend garen en oog voor originele details, zodat reparaties nauwelijks van nieuw te onderscheiden zijn.</p>
+          </div>
+          <div class="promise-card">
+            <strong>Duidelijke afspraak vooraf</strong>
+            <p>U hoort direct wat mogelijk is, wanneer uw kleding klaarligt en wat de kosten zijn — geen verrassingen achteraf.</p>
+          </div>
+          <div class="promise-card">
+            <strong>Ook op vrijdagavond open</strong>
+            <p>Zes dagen per week bereikbaar in Stratum, inclusief koopavond op vrijdag tot 20:30 uur en zaterdag tot 17:00 uur.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="beoordelingen">
+      <div class="container">
+        <div class="section-head reveal-3d">
+          <div>
+            <p class="eyebrow">Klantbeoordelingen</p>
+            <h2>4,7 uit 5 op Google<br>(52 beoordelingen).</h2>
+          </div>
+          <p class="section-desc">
+            Klanten uit heel Eindhoven waarderen onze nette stiksels, snelle doorlooptijd, nauwkeurige pasvorm en eerlijke prijzen.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card reveal-3d">
+            <div>
+              <div class="stars" aria-label="5 van 5 sterren">★★★★★</div>
+              <p>“Vakkundig en netjes afgewerkt. Mijn broek en jas zijn snel en met strakke stiksels hersteld, precies op maat voor een eerlijke prijs.”</p>
+            </div>
+            <div class="review-meta">Google-beoordeling · Kledingreparatie &amp; inkorten</div>
+          </div>
+
+          <div class="review-card reveal-3d">
+            <div>
+              <div class="stars" aria-label="5 van 5 sterren">★★★★★</div>
+              <p>“Snelle service en prettig geholpen in de winkel aan de Geldropseweg. Rits van mijn winterjas vervangen en hij gaat weer soepel dicht.”</p>
+            </div>
+            <div class="review-meta">Google-beoordeling · Rits vervangen</div>
+          </div>
+
+          <div class="review-card reveal-3d">
+            <div>
+              <div class="stars" aria-label="5 van 5 sterren">★★★★★</div>
+              <p>“Fijn adres in Stratum voor zowel kleine reparaties als stomerij. Denken goed mee en leveren altijd op tijd af.”</p>
+            </div>
+            <div class="review-meta">Google-beoordeling · Stomerij &amp; maatwerk</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Request Section -->
+    <section class="request-section" id="aanvraag">
+      <div class="container request-layout">
+        <div class="reveal-3d">
+          <p class="eyebrow">Direct contact &amp; prijsindicatie</p>
+          <h2>Stel uw reparatie- of stomerijvraag.</h2>
+          <p class="section-desc" style="margin-top: 14px;">
+            Kies hiernaast waar u hulp bij nodig heeft. We zetten uw aanvraag direct overzichtelijk klaar om per e-mail te versturen of tijdens het bellen door te geven.
+          </p>
+
+          <div class="side-contact-box">
+            <h4>Liever meteen iemand spreken?</h4>
+            <p>Voor spoedreparaties of een snelle vraag over stoffen en levertijden belt u het makkelijkst direct met de winkel.</p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a href="tel:+31402095510" class="btn btn-primary">Bel 040 209 55 10</a>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=Geldropseweg+53,+5611+SC+Eindhoven" target="_blank" rel="noopener" class="btn btn-outline">Route openen</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="request-card reveal-3d">
+          <form id="repairForm" novalidate>
+            <label class="field-label">1. Kies uw dienst</label>
+            <div class="pill-group" id="servicePills" role="radiogroup" aria-label="Kies uw dienst">
+              <button type="button" class="choice-pill is-active" data-value="Kledingreparatie">Kledingreparatie</button>
+              <button type="button" class="choice-pill" data-value="Kleding op maat">Kleding op maat</button>
+              <button type="button" class="choice-pill" data-value="Stomerij">Stomerij</button>
+              <button type="button" class="choice-pill" data-value="Gordijnen, kussens & tassen">Gordijnen, kussens &amp; tassen</button>
+            </div>
+
+            <label class="field-label">2. Gewenste planning</label>
+            <div class="pill-group" id="urgencyPills" role="radiogroup" aria-label="Gewenste planning">
+              <button type="button" class="choice-pill is-active" data-value="Standaard (in overleg)">Standaard</button>
+              <button type="button" class="choice-pill" data-value="Spoed (zo snel mogelijk)">Spoed</button>
+              <button type="button" class="choice-pill" data-value="Eerst vrijblijvend advies / prijsindicatie">Eerst prijsindicatie</button>
+            </div>
+
+            <div class="form-grid">
+              <div class="input-wrap">
+                <label class="field-label" for="custName">Uw naam *</label>
+                <input type="text" id="custName" name="name" placeholder="Bijv. Lotte van Dijk" autocomplete="name" required>
+              </div>
+              <div class="input-wrap">
+                <label class="field-label" for="custPhone">Telefoonnummer *</label>
+                <input type="tel" id="custPhone" name="phone" placeholder="Bijv. 06 12345678" autocomplete="tel" required>
+              </div>
+            </div>
+
+            <div class="input-wrap">
+              <label class="field-label" for="custDetails">Korte omschrijving van het kledingstuk of textiel *</label>
+              <textarea id="custDetails" name="details" placeholder="Bijv. Winterjas met kapotte rits, of twee pantalons 3 cm inkorten..." required></textarea>
+            </div>
+
+            <div class="form-error" id="formError" role="alert"></div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; padding:15px 24px; font-size:15px;">
+              Aanvraag klaarzetten &amp; versturen
+            </button>
+          </form>
+
+          <div class="form-confirmation" id="formConfirmation" aria-live="polite">
+            <h3>Uw aanvraag staat klaar</h3>
+            <p style="margin:0; font-size:14.5px; color:var(--navy);">
+              Uw e-mailapp wordt geopend met onderstaande samenvatting voor Kledingreparatie &amp; Stomerij Burhan. U kunt ook direct bellen of de tekst kopiëren.
+            </p>
+            <div class="summary-box" id="summaryText"></div>
+            <div class="confirm-actions">
+              <a href="#" id="mailtoAction" class="btn btn-primary">Open in e-mailapp</a>
+              <a href="tel:+31402095510" class="btn btn-brass">Bel 040 209 55 10</a>
+              <button type="button" id="copySummaryBtn" class="btn btn-outline">Kopieer tekst</button>
+              <button type="button" id="resetFormBtn" class="btn btn-outline">Nieuwe aanvraag</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Opening Hours & Location -->
+    <section id="openingstijden">
+      <div class="container">
+        <div class="section-head reveal-3d">
+          <div>
+            <p class="eyebrow">Bezoek ons atelier</p>
+            <h2>Openingstijden &amp; route.</h2>
+          </div>
+          <p class="section-desc">
+            Gelegen aan de Geldropseweg 53 in Stratum, op enkele minuten van het centrum van Eindhoven. U hoeft voor de meeste reparaties geen afspraak te maken.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <div class="hours-card reveal-3d">
+            <div class="live-banner" id="hoursLiveBanner">
+              <span id="hoursLiveText">Status laden…</span>
+              <span id="hoursClock" style="font-variant-numeric: tabular-nums; opacity: 0.85;"></span>
+            </div>
+
+            <table class="hours-table" aria-label="Openingstijden Kledingreparatie & Stomerij Burhan">
+              <tbody>
+                <tr data-day="1"><td>Maandag</td><td>10:00 – 18:30</td></tr>
+                <tr data-day="2"><td>Dinsdag</td><td>09:00 – 18:30</td></tr>
+                <tr data-day="3"><td>Woensdag</td><td>09:00 – 18:30</td></tr>
+                <tr data-day="4"><td>Donderdag</td><td>09:00 – 18:30</td></tr>
+                <tr data-day="5"><td>Vrijdag (koopavond)</td><td>09:00 – 20:30</td></tr>
+                <tr data-day="6"><td>Zaterdag</td><td>09:00 – 17:00</td></tr>
+                <tr data-day="0"><td>Zondag</td><td>Gesloten</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="map-card reveal-3d">
+            <div class="address-block">
+              <div>
+                <strong>Geldropseweg 53</strong>
+                <p>5611 SC Eindhoven · Stratum<br>Tel: <a href="tel:+31402095510" style="color:var(--navy); font-weight:600; text-decoration:none;">040 209 55 10</a> · <a href="mailto:info@kledingreparatieburhan.nl" style="color:var(--navy); font-weight:600; text-decoration:none;">info@kledingreparatieburhan.nl</a></p>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=Geldropseweg+53,+5611+SC+Eindhoven" target="_blank" rel="noopener" class="btn btn-primary">
+                Route in Google Maps
+              </a>
+            </div>
+
+            <div class="map-embed">
+              <iframe
+                title="Locatie Kledingreparatie & Stomerij Burhan op de kaart"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=5.4815%2C51.4308%2C5.4945%2C51.4375&amp;layer=mapnik&amp;marker=51.434152%2C5.487977">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--navy);">Kledingreparatie &amp; Stomerij Burhan</strong> · Geldropseweg 53, 5611 SC Eindhoven
+      </div>
+      <div class="footer-links">
+        <a href="tel:+31402095510">040 209 55 10</a>
+        <a href="mailto:info@kledingreparatieburhan.nl">info@kledingreparatieburhan.nl</a>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Geldropseweg+53,+5611+SC+Eindhoven" target="_blank" rel="noopener">Route</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Quick-Action Bar -->
+  <nav class="mobile-bar" aria-label="Snelle acties">
+    <a href="tel:+31402095510" class="mobile-primary">
+      <span>Bellen</span>
+    </a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=Geldropseweg+53,+5611+SC+Eindhoven" target="_blank" rel="noopener">
+      <span>Route</span>
+    </a>
+    <a href="#aanvraag">
+      <span>Aanvragen</span>
+    </a>
+  </nav>
+
+  <script>
+    (function () {
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reducedMotion) document.documentElement.classList.add('js-anim');
+
+      // 1. Live Opening Hours (Europe/Amsterdam)
+      const schedule = {
+        0: null,
+        1: { open: 10 * 60, close: 18 * 60 + 30, label: '10:00 – 18:30', openStr: '10:00', closeStr: '18:30' },
+        2: { open: 9 * 60, close: 18 * 60 + 30, label: '09:00 – 18:30', openStr: '09:00', closeStr: '18:30' },
+        3: { open: 9 * 60, close: 18 * 60 + 30, label: '09:00 – 18:30', openStr: '09:00', closeStr: '18:30' },
+        4: { open: 9 * 60, close: 18 * 60 + 30, label: '09:00 – 18:30', openStr: '09:00', closeStr: '18:30' },
+        5: { open: 9 * 60, close: 20 * 60 + 30, label: '09:00 – 20:30', openStr: '09:00', closeStr: '20:30' },
+        6: { open: 9 * 60, close: 17 * 60, label: '09:00 – 17:00', openStr: '09:00', closeStr: '17:00' }
+      };
+      const dayNames = ['zondag', 'maandag', 'dinsdag', 'woensdag', 'donderdag', 'vrijdag', 'zaterdag'];
+
+      function updateOpenStatus() {
+        const now = new Date();
+        const parts = new Intl.DateTimeFormat('en-GB', {
+          timeZone: 'Europe/Amsterdam',
+          weekday: 'short',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: false
+        }).formatToParts(now);
+
+        const map = {};
+        for (const p of parts) map[p.type] = p.value;
+        const wkMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+        const dayIdx = wkMap[map.weekday] ?? now.getDay();
+        const hour = parseInt(map.hour, 10);
+        const minute = parseInt(map.minute, 10);
+        const minsNow = hour * 60 + minute;
+        const today = schedule[dayIdx];
+
+        let isOpen = false;
+        let statusMsg = '';
+
+        if (today && minsNow >= today.open && minsNow < today.close) {
+          isOpen = true;
+          statusMsg = 'Nu geopend · vandaag tot ' + today.closeStr;
+        } else if (today && minsNow < today.open) {
+          statusMsg = 'Straks geopend · vandaag vanaf ' + today.openStr;
+        } else {
+          for (let offset = 1; offset <= 7; offset++) {
+            const nextIdx = (dayIdx + offset) % 7;
+            if (schedule[nextIdx]) {
+              const prefix = offset === 1 ? 'morgen' : dayNames[nextIdx];
+              statusMsg = 'Momenteel gesloten · ' + prefix + ' vanaf ' + schedule[nextIdx].openStr;
+              break;
+            }
+          }
+        }
+
+        const heroPill = document.getElementById('heroStatusPill');
+        const heroText = document.getElementById('heroStatusText');
+        const liveBanner = document.getElementById('hoursLiveBanner');
+        const liveText = document.getElementById('hoursLiveText');
+        const clockEl = document.getElementById('hoursClock');
+
+        if (heroPill && heroText) {
+          heroPill.classList.toggle('is-closed', !isOpen);
+          heroText.textContent = statusMsg;
+        }
+        if (liveBanner && liveText) {
+          liveBanner.classList.toggle('is-closed', !isOpen);
+          liveText.textContent = statusMsg;
+        }
+        if (clockEl) {
+          clockEl.textContent = String(hour).padStart(2, '0') + ':' + String(minute).padStart(2, '0') + ' (Eindhoven)';
+        }
+
+        document.querySelectorAll('.hours-table tr[data-day]').forEach(function (tr) {
+          tr.classList.toggle('is-today', parseInt(tr.getAttribute('data-day'), 10) === dayIdx);
+        });
+      }
+
+      updateOpenStatus();
+      setInterval(updateOpenStatus, 60000);
+
+      // 2. Scroll Progress + Scroll-linked 3D Hero Stage + IntersectionObserver 3D Reveals
+      const progressEl = document.getElementById('scrollProgress');
+      const heroStage = document.getElementById('heroStage');
+
+      if (!reducedMotion) {
+        let ticking = false;
+        window.addEventListener('scroll', function () {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () {
+            const docH = document.documentElement.scrollHeight - window.innerHeight;
+            const pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+            if (progressEl) progressEl.style.width = pct.toFixed(2) + '%';
+
+            if (heroStage && window.innerWidth > 980) {
+              const clamped = Math.min(1, window.scrollY / 600);
+              heroStage.style.transform = 'rotateX(' + (clamped * 4.5).toFixed(2) + 'deg) rotateY(' + (-clamped * 3.5).toFixed(2) + 'deg) translate3d(0,' + (clamped * -14).toFixed(1) + 'px,0)';
+            }
+            ticking = false;
+          });
+        }, { passive: true });
+
+        // Interactive subtle 3D pointer tilt on hero stage & service cards
+        if (heroStage && window.matchMedia('(pointer: fine)').matches) {
+          heroStage.addEventListener('mousemove', function (e) {
+            const r = heroStage.getBoundingClientRect();
+            const x = (e.clientX - r.left) / r.width - 0.5;
+            const y = (e.clientY - r.top) / r.height - 0.5;
+            heroStage.style.transform = 'rotateX(' + (-y * 7).toFixed(2) + 'deg) rotateY(' + (x * 8).toFixed(2) + 'deg) translate3d(0,-4px,0)';
+          });
+          heroStage.addEventListener('mouseleave', function () {
+            heroStage.style.transform = 'rotateX(0deg) rotateY(0deg) translate3d(0,0,0)';
+          });
+        }
+
+        if (window.matchMedia('(pointer: fine)').matches) {
+          document.querySelectorAll('.tilt-card').forEach(function (card) {
+            card.addEventListener('mousemove', function (e) {
+              const r = card.getBoundingClientRect();
+              const x = (e.clientX - r.left) / r.width - 0.5;
+              const y = (e.clientY - r.top) / r.height - 0.5;
+              card.style.transform = 'perspective(900px) rotateX(' + (-y * 4.5).toFixed(2) + 'deg) rotateY(' + (x * 4.5).toFixed(2) + 'deg) translate3d(0,-4px,0)';
+            });
+            card.addEventListener('mouseleave', function () {
+              card.style.transform = '';
+            });
+          });
+        }
+
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        document.querySelectorAll('.reveal-3d').forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        document.querySelectorAll('.reveal-3d').forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+
+      // 3. Interactive Form & Pill Selection
+      let selectedService = 'Kledingreparatie';
+      let selectedUrgency = 'Standaard (in overleg)';
+
+      function bindPillGroup(containerId, onSelect) {
+        const group = document.getElementById(containerId);
+        if (!group) return;
+        group.querySelectorAll('.choice-pill').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            group.querySelectorAll('.choice-pill').forEach(function (b) { b.classList.remove('is-active'); });
+            btn.classList.add('is-active');
+            onSelect(btn.getAttribute('data-value') || btn.textContent.trim());
+          });
+        });
+      }
+
+      bindPillGroup('servicePills', function (val) { selectedService = val; });
+      bindPillGroup('urgencyPills', function (val) { selectedUrgency = val; });
+
+      // Connect service card CTA buttons to form
+      document.querySelectorAll('[data-select-service]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const targetService = btn.getAttribute('data-select-service');
+          selectedService = targetService;
+          document.querySelectorAll('#servicePills .choice-pill').forEach(function (pill) {
+            pill.classList.toggle('is-active', pill.getAttribute('data-value') === targetService);
+          });
+          const sec = document.getElementById('aanvraag');
+          if (sec) sec.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
+          const nameInput = document.getElementById('custName');
+          if (nameInput) setTimeout(function () { nameInput.focus(); }, 350);
+        });
+      });
+
+      const form = document.getElementById('repairForm');
+      const errorBox = document.getElementById('formError');
+      const confirmBox = document.getElementById('formConfirmation');
+      const summaryEl = document.getElementById('summaryText');
+      const mailtoLink = document.getElementById('mailtoAction');
+      const copyBtn = document.getElementById('copySummaryBtn');
+      const resetBtn = document.getElementById('resetFormBtn');
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = document.getElementById('custName').value.trim();
+          const phone = document.getElementById('custPhone').value.trim();
+          const details = document.getElementById('custDetails').value.trim();
+
+          if (!name || !phone || !details) {
+            errorBox.textContent = 'Vul alstublieft uw naam, telefoonnummer en een korte omschrijving in.';
+            errorBox.classList.add('is-visible');
+            return;
+          }
+
+          errorBox.classList.remove('is-visible');
+
+          const body = [
+            'Beste Burhan,',
+            '',
+            'Ik wil graag een aanvraag doen via de website:',
+            '- Dienst: ' + selectedService,
+            '- Planning: ' + selectedUrgency,
+            '- Omschrijving: ' + details,
+            '',
+            'Contactgegevens:',
+            '- Naam: ' + name,
+            '- Telefoon: ' + phone,
+            '',
+            'Met vriendelijke groet,',
+            name
+          ].join('\n');
+
+          const subject = 'Aanvraag ' + selectedService + ' — ' + name;
+          const href = 'mailto:info@kledingreparatieburhan.nl?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+
+          summaryEl.textContent = body;
+          mailtoLink.setAttribute('href', href);
+
+          form.style.display = 'none';
+          confirmBox.classList.add('is-visible');
+
+          // Trigger pre-filled email client automatically
+          window.location.href = href;
+        });
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          const txt = summaryEl.textContent || '';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(txt).then(function () {
+              copyBtn.textContent = 'Gekopieerd ✓';
+              setTimeout(function () { copyBtn.textContent = 'Kopieer tekst'; }, 2200);
+            });
+          }
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          confirmBox.classList.remove('is-visible');
+          form.style.display = 'block';
+          form.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
